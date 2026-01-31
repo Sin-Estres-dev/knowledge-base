@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "deasync": "^0.1.14",
-    "follow-redirects": "^1.7.0",
+    "follow-redirects": "^1.15.6",
     "fs-extra": "^7.0.1",
     "ncp": "^2.0.0",
     "noop": "^0.2.2"
